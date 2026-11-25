@@ -1,0 +1,50 @@
+<section id="register">
+    <h2>Student Event Registration</h2>
+    <form action="#" method="POST">
+        <!-- Text Fields -->
+        <div>
+            <label for="fullName">Full Name:</label>
+            <input type="text" id="fullName" name="fullName" required placeholder="Enter your full name">
+        </div>
+
+        <div>
+            <label for="email">University Email:</label>
+            <input type="email" id="email" name="email" required placeholder="student@kluniversity.in">
+        </div>
+
+        <!-- Dropdown (Select) -->
+        <div>
+            <label for="year">Academic Year:</label>
+            <select id="year" name="year" required>
+                <option value="">--Select Year--</option>
+                <option value="1">1st Year</option>
+                <option value="2">2nd Year</option>
+                <option value="3">3rd Year</option>
+                <option value="4">4th Year</option>
+            </select>
+        </div>
+
+        <!-- Radio Buttons inside a Fieldset -->
+        <fieldset>
+            <legend>Gender / Category:</legend>
+            <label><input type="radio" name="category" value="ug" checked> Undergraduate</label>
+            <label><input type="radio" name="category" value="pg"> Postgraduate</label>
+        </fieldset>
+
+        <!-- Checkboxes -->
+        <fieldset>
+            <legend>Events Interested In:</legend>
+            <label><input type="checkbox" name="events" value="tech"> Tech Symposium</label>
+            <label><input type="checkbox" name="events" value="cultural"> Cultural Fest</label>
+        </fieldset>
+
+        <!-- Textarea -->
+        <div>
+            <label for="comments">Additional Comments / Queries:</label>
+            <textarea id="comments" name="comments" rows="4" placeholder="Type any special requests here..."></textarea>
+        </div>
+
+        <!-- Submit Button -->
+        <button type="submit">Submit Registration</button>
+    </form>
+</section>

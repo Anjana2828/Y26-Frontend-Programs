@@ -1,0 +1,83 @@
+<!--Before code(Non-semantic)-->
+<!DOCTYPE html>
+<html>
+<head>
+  <title>hospital page</title>
+</head>
+<body bgcolor="#ffffff">
+
+  <div style="background:blue; color:white; padding:20px;">
+    <font size="6"><b>CityCare Hospital</b></font><br>
+    <i>Best care</i>
+    <div style="margin-top:10px;">
+      <a href="#services" style="color:white;">Services</a> | 
+      <a href="#doctors" style="color:white;">Doctors</a> | 
+      <a href="#appointment" style="color:white;">Book</a>
+    </div>
+  </div>
+
+  <div style="padding:20px;">
+    
+    <div id="services">
+      <h3>Our Hospital Services</h3>
+      <div>
+        <b>Cardiology</b>
+        <p>24/7 cardiac diagnostics, ECG, and care.</p>
+      </div>
+      <div>
+        <b>Orthopedics</b>
+        <p>Bone, joint, and sports injury treatment.</p>
+      </div>
+    </div>
+
+    <div id="doctors">
+      <h4>Specialist Doctors</h4>
+      <div>
+        <b>Dr. Ananya Sharma</b> - Cardiology (14 Years Experience)
+      </div>
+      <div>
+        <b>Dr. Rajesh Verma</b> - Orthopedics (11 Years Experience)
+      </div>
+    </div>
+
+    <div id="appointment">
+      <h2>Book a Patient Appointment</h2>
+      <form action="/submit" method="POST">
+        Full Name:<br>
+        <input type="text" name="patientName"><br><br>
+
+        Email Address:<br>
+        <input type="text" name="patientEmail"><br><br>
+
+        Phone Number:<br>
+        <input type="text" name="patientPhone"><br><br>
+
+        Select Department:<br>
+        <select name="department">
+          <option value="cardiology">Cardiology</option>
+          <option value="orthopedics">Orthopedics</option>
+        </select><br><br>
+
+        Preferred Date:<br>
+        <input type="text" name="apptDate" placeholder="DD/MM/YYYY"><br><br>
+
+        Visit Type:<br>
+        <input type="radio" name="visitType" value="new"> New Patient
+        <input type="radio" name="visitType" value="followup"> Follow-up<br><br>
+
+        <input type="submit" value="Submit">
+      </form>
+    </div>
+
+    <div style="background:#eee; padding:10px; margin-top:20px;">
+      <b>Emergency Help:</b> Call 1800-123-456
+    </div>
+
+  </div>
+
+  <div style="text-align:center; padding:10px; font-size:12px;">
+    &copy; 2026 CityCare Hospital
+  </div>
+
+</body>
+</html>

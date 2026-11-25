@@ -1,0 +1,131 @@
+<!--After code(Refactored semantic HTML webpage)-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CityCare Multi-Specialty Hospital | Patient Appointment Portal</title>
+  <style>
+    body { font-family: Arial, sans-serif; line-height: 1.6; margin: 0; color: #222; }
+    .skip-link { position: absolute; left: -999px; background: #004080; color: #fff; padding: 8px; }
+    .skip-link:focus { left: 10px; top: 10px; z-index: 100; }
+    header, nav, main, footer { max-width: 960px; margin: auto; padding: 1rem; }
+    header { background: #004080; color: #fff; }
+    nav ul { list-style: none; padding: 0; display: flex; gap: 1.5rem; }
+    nav a { color: #fff; text-decoration: underline; }
+    :focus { outline: 3px solid #ff9900; outline-offset: 2px; }
+    section { margin-bottom: 2rem; border-bottom: 1px solid #ddd; padding-bottom: 1.5rem; }
+    .form-group { margin-bottom: 1rem; }
+    label { display: block; font-weight: bold; margin-bottom: 0.25rem; }
+    input, select, textarea { width: 100%; max-width: 400px; padding: 0.5rem; font-size: 1rem; }
+    fieldset { border: 1px solid #ccc; padding: 1rem; max-width: 420px; margin-bottom: 1rem; }
+    button { background: #004080; color: #fff; padding: 0.75rem 1.5rem; border: none; font-size: 1rem; cursor: pointer; }
+    button:hover { background: #002b59; }
+    aside { background: #f4f8fb; padding: 1rem; border-left: 4px solid #004080; }
+  </style>
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header>
+    <h1>CityCare Multi-Specialty Hospital</h1>
+    <p>Compassionate Care &amp; Advanced Medical Excellence</p>
+    <nav aria-label="Primary Navigation">
+      <ul>
+        <li><a href="#services">Hospital Services</a></li>
+        <li><a href="#doctors">Our Doctors</a></li>
+        <li><a href="#appointment">Book Appointment</a></li>
+        <li><a href="#emergency-info">Emergency Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <section id="services" aria-labelledby="services-heading">
+      <h2 id="services-heading">Our Hospital Services</h2>
+      <article>
+        <h3>Cardiology &amp; Heart Care</h3>
+        <p>24/7 cardiac diagnostics, ECG, echocardiography, and interventional cardiology procedures.</p>
+      </article>
+      <article>
+        <h3>Orthopedics &amp; Joint Replacement</h3>
+        <p>Comprehensive bone, joint, sports injury treatment, and physiotherapy rehabilitation.</p>
+      </article>
+    </section>
+
+    <section id="doctors" aria-labelledby="doctors-heading">
+      <h2 id="doctors-heading">Specialist Doctors</h2>
+      <article>
+        <h3>Dr. Ananya Sharma, MD</h3>
+        <p><strong>Department:</strong> Cardiology | <strong>Experience:</strong> 14 Years</p>
+      </article>
+      <article>
+        <h3>Dr. Rajesh Verma, MS (Ortho)</h3>
+        <p><strong>Department:</strong> Orthopedics | <strong>Experience:</strong> 11 Years</p>
+      </article>
+    </section>
+
+    <section id="appointment" aria-labelledby="appointment-heading">
+      <h2 id="appointment-heading">Book a Patient Appointment</h2>
+      <p id="form-instructions">Fields marked with an asterisk (*) are required.</p>
+
+      <form action="/submit-appointment" method="POST" aria-describedby="form-instructions">
+        
+        <div class="form-group">
+          <label for="patient-name">Full Name *</label>
+          <input type="text" id="patient-name" name="patientName" required minlength="3" autocomplete="name" placeholder="e.g., Ravi Kumar">
+        </div>
+
+        <div class="form-group">
+          <label for="patient-email">Email Address *</label>
+          <input type="email" id="patient-email" name="patientEmail" required autocomplete="email" placeholder="e.g., ravi@example.com">
+        </div>
+
+        <div class="form-group">
+          <label for="patient-phone">Phone Number (10 digits) *</label>
+          <input type="tel" id="patient-phone" name="patientPhone" required pattern="[0-9]{10}" aria-describedby="phone-hint" placeholder="9876543210">
+          <small id="phone-hint">Enter a valid 10-digit mobile number.</small>
+        </div>
+
+        <div class="form-group">
+          <label for="department">Select Department / Doctor *</label>
+          <select id="department" name="department" required>
+            <option value="">-- Choose a Specialist --</option>
+            <option value="cardiology">Cardiology - Dr. Ananya Sharma</option>
+            <option value="orthopedics">Orthopedics - Dr. Rajesh Verma</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="appt-date">Preferred Appointment Date *</label>
+          <input type="date" id="appt-date" name="apptDate" required min="2026-11-24">
+        </div>
+
+        <fieldset>
+          <legend>Visit Type *</legend>
+          <input type="radio" id="visit-new" name="visitType" value="new" required style="width:auto;">
+          <label for="visit-new" style="display:inline; font-weight:normal;">First-Time Consultation</label><br>
+          
+          <input type="radio" id="visit-followup" name="visitType" value="followup" style="width:auto;">
+          <label for="visit-followup" style="display:inline; font-weight:normal;">Follow-Up Visit</label>
+        </fieldset>
+
+        <button type="submit">Confirm Appointment</button>
+      </form>
+    </section>
+
+    <aside id="emergency-info" aria-labelledby="emergency-heading">
+      <h2 id="emergency-heading">24/7 Emergency Helpline</h2>
+      <p>For immediate medical emergencies, call <a href="tel:+911800123456">1800-123-456</a>.</p>
+    </aside>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 CityCare Multi-Specialty Hospital. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
